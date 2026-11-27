@@ -120,7 +120,7 @@
   .hero-text{display:flex;flex-direction:column;gap:5px;min-width:0}
   .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
   .eyebrow .kr{letter-spacing:.1em}
-  .hero h2{margin:0;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1}
+  .hero h3{margin:0;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1}
   .title-row{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
   .title-row .kr{font-size:18px;font-weight:700;color:#cfc6b5}
   .meta{font-size:12px;color:var(--muted);letter-spacing:.06em}
@@ -133,7 +133,7 @@
 
   .section{padding:22px 20px 10px;display:flex;flex-direction:column;gap:6px}
   .head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding-bottom:10px}
-  h3{margin:0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+  h2{margin:0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
   .head .kr{font-size:12px;color:var(--muted)}
   .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid var(--line);min-height:48px;transition:opacity .15s ease}
   .row:hover{color:var(--gold)}
@@ -151,8 +151,7 @@
   .world .s{font-size:13px;color:#9fb5ab}
 
   .army{background:var(--army-bg);color:var(--army-ink);border:1.5px solid var(--army-accent);border-radius:22px;padding:22px 20px 16px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
-  .army .deco{position:absolute;right:-22px;top:282px}
-  .army h3{color:var(--army-accent)}
+  .army h2{color:var(--army-accent)}
   .army .head .kr{color:var(--army-mid)}
   .army .big{display:flex;flex-direction:column;gap:4px;padding-right:80px}
   .army .hajima{font-size:52px;font-weight:800;letter-spacing:-.03em;line-height:.95}
@@ -163,9 +162,7 @@
   .army .btn-play .kr{letter-spacing:0}
   .reels{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 4px;scrollbar-width:none;position:relative;z-index:1}
   .reels::-webkit-scrollbar{display:none}
-  .reel{flex:0 0 31%;max-width:130px;aspect-ratio:9/16;border-radius:14px;overflow:hidden;position:relative;scroll-snap-align:start;background:#2a2340;box-shadow:0 4px 14px rgba(60,40,140,.18)}
   .reel img{width:100%;height:100%;object-fit:cover;display:block}
-  .reel span{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 7px;font-size:12px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
   .army .btn-play{position:relative;z-index:1}
   .army .row{border-top-color:var(--army-line);padding:12px 0;color:var(--army-ink)}
   .army .row:last-child{padding-bottom:2px}
@@ -222,14 +219,35 @@
   .about .btn{margin-top:6px}
   .about .mail{margin:0;text-align:center;font-size:14px;color:var(--soft);user-select:all}
   .about .note{margin:4px 0 0;font-size:12px;color:var(--muted)}
-  </style>
+    .feat{display:flex;gap:14px;align-items:stretch;padding:10px;border-radius:18px;background:rgba(74,53,168,.09);border:1px solid var(--army-line);position:relative;z-index:1}
+  .feat img{width:112px;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:12px;display:block;flex:none;box-shadow:0 6px 18px rgba(60,40,140,.25)}
+  .feat .ft{display:flex;flex-direction:column;gap:6px;justify-content:center;min-width:0}
+  .feat .eb{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#e86a1e}
+  .feat .fn{font-family:'Unbounded','Bricolage Grotesque',sans-serif;font-size:20px;font-weight:800;line-height:1.1;color:var(--army-ink)}
+  .feat .fd{font-size:14px;line-height:1.4;color:var(--army-mid)}
+  .feat .fw{margin-top:4px;align-self:flex-start;padding:8px 14px;border-radius:999px;background:var(--army-accent);color:#f4f0ff;font-size:14px;font-weight:800}
+  .feat:hover .fw{filter:brightness(1.15)}
+  .reels-wrap{position:relative}
+  .reel{flex:0 0 42%;max-width:170px;scroll-snap-align:start;display:flex;flex-direction:column;gap:6px}
+  .reel .th{display:block;position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#2a2340;box-shadow:0 4px 14px rgba(60,40,140,.18)}
+  .reel .cap{font-size:13px;font-weight:700;color:var(--army-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rarr{display:none;position:absolute;top:38%;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:var(--army-accent);color:#fff;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(40,20,120,.35)}
+  .rarr.prev{left:-8px}.rarr.next{right:-8px}
+  @media (hover:hover) and (pointer:fine){.rarr{display:block}}
+  .army .big{position:relative}
+  .army .big .deco{position:absolute;right:-48px;top:-34px}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:12px}
+  .army a:focus-visible,.army button:focus-visible{outline-color:#e86a1e}
+  .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
 <main class="page">
 
   <header>
     <div class="brand">
-      <h1 class="logo" aria-label="demosaii">demosa<span class="i heart" aria-hidden="true"></span><span class="i tang" aria-hidden="true"></span></h1>
+      <h1 class="logo" aria-label="demosaii">demosa<span class="i heart"><span class="vh">i</span></span><span class="i tang"><span class="vh">i</span></span></h1>
     </div>
     <p class="lede">BTS animations &amp; music that tells stories. <span class="kr" lang="ko">BTS 애니메이션, 그리고 이야기가 되는 음악.</span></p>
     <nav class="jump" aria-label="Sections">
@@ -243,17 +261,29 @@
   </header>
 
   <section class="army" id="army" aria-labelledby="h-army">
-    <svg class="deco" aria-hidden="true" width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#ff8a3a"/><path d="M60 12c-2 8-1 13 2 18" stroke="#3f7d2f" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
-    <div class="head"><h3 id="h-army">For ARMY</h3><span class="kr" lang="ko">아미에게</span></div>
-    <div class="reels" aria-label="BTS animations on Instagram">
-      <a class="reel" href="https://www.instagram.com/reel/DgOeHW6yfcA/" data-name="LOST IN BUSAN"><img src="reel-lost-in-busan.jpg" width="360" height="640" alt="LOST IN BUSAN — BTS fan animation by demosaii"></a>
-      <a class="reel" href="https://www.instagram.com/reel/DeioAuxjtO_/" data-name="LIFE OF ARMY · Part 2"><img src="reel-life-of-army-2.jpg" width="360" height="640" alt="LIFE OF ARMY · Part 2 — BTS fan animation by demosaii"></a>
-      <a class="reel" href="https://www.instagram.com/reel/Dej2y2ZuuLc/" data-name="POP! · Namjoon"><img src="reel-pop.jpg" width="360" height="640" alt="POP! · Namjoon — BTS fan animation by demosaii"></a>
-      <a class="reel" href="https://www.instagram.com/reel/DfYmnP_y7Dr/" data-name="LIFE OF ARMY · Part 3"><img loading="lazy" src="reel-life-of-army-3.jpg" width="360" height="640" alt="LIFE OF ARMY · Part 3 — BTS fan animation by demosaii"></a>
-      <a class="reel" href="https://www.instagram.com/reel/DgFycDgSPBY/" data-name="The Night the City Turned Purple · Kaohsiung"><img loading="lazy" src="reel-kaohsiung.jpg" width="360" height="640" alt="The Night the City Turned Purple · Kaohsiung — BTS fan animation by demosaii"></a>
+    <div class="head"><h2 id="h-army">For ARMY</h2><span class="kr" lang="ko">아미에게</span></div>
+    <a class="feat" href="https://www.instagram.com/reel/DgOeHW6yfcA/" data-name="LOST IN BUSAN (featured)">
+      <img src="reel-lost-in-busan.jpg" width="360" height="640" alt="LOST IN BUSAN — BTS fan animation by demosaii">
+      <span class="ft">
+        <span class="eb">New · <span class="kr" lang="ko">신작</span></span>
+        <span class="fn">LOST IN BUSAN</span>
+        <span class="fd">All phones dead. A seagull steals Jin's. Four teams, one city, zero signal.</span>
+        <span class="fw">▶ Watch the story</span>
+      </span>
+    </a>
+    <div class="reels-wrap">
+    <button class="rarr prev" type="button" aria-label="Previous animations">‹</button>
+    <button class="rarr next" type="button" aria-label="More animations">›</button>
+    <div class="reels" aria-label="More BTS animations on Instagram">
+      <a class="reel" href="https://www.instagram.com/reel/DeioAuxjtO_/" data-name="LIFE OF ARMY · Part 2"><span class="th"><img src="reel-life-of-army-2.jpg" width="360" height="640" alt="LIFE OF ARMY · Part 2 — BTS fan animation by demosaii"></span><span class="cap">Life of ARMY · Ep 2</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/Dej2y2ZuuLc/" data-name="POP! · Namjoon"><span class="th"><img src="reel-pop.jpg" width="360" height="640" alt="POP! · Namjoon — BTS fan animation by demosaii"></span><span class="cap">POP!</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/DfYmnP_y7Dr/" data-name="LIFE OF ARMY · Part 3"><span class="th"><img loading="lazy" src="reel-life-of-army-3.jpg" width="360" height="640" alt="LIFE OF ARMY · Part 3 — BTS fan animation by demosaii"></span><span class="cap">Life of ARMY · Ep 3</span></a>
+      <a class="reel" href="https://www.instagram.com/reel/DgFycDgSPBY/" data-name="The Night the City Turned Purple · Kaohsiung"><span class="th"><img loading="lazy" src="reel-kaohsiung.jpg" width="360" height="640" alt="The Night the City Turned Purple · Kaohsiung — BTS fan animation by demosaii"></span><span class="cap">Kaohsiung</span></a>
+    </div>
     </div>
     <a class="btn btn-play" href="https://www.instagram.com/demosaii/reels/">▶ ALL BTS ANIMATIONS · <span class="kr" lang="ko">전체 보기</span></a>
     <div class="big">
+    <svg class="deco" aria-hidden="true" width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#ff8a3a"/><path d="M60 12c-2 8-1 13 2 18" stroke="#3f7d2f" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
       <div class="hajima">HAJIMA<span>!</span></div>
       <div class="sub">Yoongi's Tangerine Catch</div>
       <div class="desc">Catch the falling tangerines. Drop five and it's over. <span class="kr" lang="ko">떨어지는 귤을 받아요.</span></div>
@@ -274,17 +304,17 @@
       <img src="jongno-cover-256.jpg" width="128" height="128" width="128" height="128" alt="JONGNO album cover — an ink-wash painting of a lantern-lit Joseon street at night">
       <div class="hero-text">
         <div class="eyebrow">New single · <span class="kr" lang="ko">신곡</span></div>
-        <div class="title-row"><h2>At the Well</h2><span class="kr" lang="ko">우물가</span></div>
+        <div class="title-row"><h3>At the Well</h3><span class="kr" lang="ko">우물가</span></div>
         <div class="meta">ALBUM JONGNO 종로 · GUGAK HIP-HOP</div>
       </div>
     </div>
     <div class="btns">
-      <a class="btn btn-gold" href="https://open.spotify.com/album/4zA2PsPwS0qhXo12F8pCPv">Listen · Spotify</a>
+      <a class="btn btn-gold" href="https://open.spotify.com/track/6EMjyKmWq1YTLxTRjVcFbq">Listen · Spotify</a>
     </div>
   </section>
 
   <section class="tile section" id="music" aria-labelledby="h-music">
-    <div class="head"><h3 id="h-music">For music lovers</h3><span class="kr" lang="ko">음악 듣는 분들께</span></div>
+    <div class="head"><h2 id="h-music">For music lovers</h2><span class="kr" lang="ko">음악 듣는 분들께</span></div>
     <a class="row" href="https://open.spotify.com/album/3GwM6Zv6jXXYmTNS1MByUD">
       <span class="t"><span class="n">HANPAN <span class="kr" lang="ko">한판</span></span><span class="s">Gugak house album · 8 tracks · <span class="kr" lang="ko">국악 하우스 앨범</span></span></span>
       <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
@@ -311,7 +341,7 @@
 
 
   <section class="follow" id="follow" aria-labelledby="h-follow">
-    <div class="head" style="padding-bottom:0"><h3 id="h-follow">Follow</h3><span class="kr" lang="ko">팔로우</span></div>
+    <div class="head" style="padding-bottom:0"><h2 id="h-follow">Follow</h2><span class="kr" lang="ko">팔로우</span></div>
     <div class="pills">
       <a class="pill" href="https://www.instagram.com/demosaii" rel="me">Instagram</a>
       <a class="pill" href="https://www.tiktok.com/@demosaii" rel="me">TikTok</a>
@@ -320,7 +350,7 @@
   </section>
 
   <section class="tile section" id="tools" aria-labelledby="h-creators">
-    <div class="head"><h3 id="h-creators">For creators</h3><span class="kr" lang="ko">만드는 사람들에게</span></div>
+    <div class="head"><h2 id="h-creators">For creators</h2><span class="kr" lang="ko">만드는 사람들에게</span></div>
     <a class="row" href="https://style-console.vercel.app/">
       <span class="t"><span class="n">Style Console</span><span class="s">Anime style prompts · <span class="kr" lang="ko">애니 스타일 프롬프트</span></span></span>
       <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
@@ -345,7 +375,7 @@
   </a>
 
   <section class="tile section about" id="about" aria-labelledby="h-about">
-    <div class="head"><h3 id="h-about">About</h3><span class="kr" lang="ko">소개</span></div>
+    <div class="head"><h2 id="h-about">About</h2><span class="kr" lang="ko">소개</span></div>
     <p class="bio">I'm demosaii. I make animated stories for ARMY and original Korean fusion music — gugak hip-hop, gugak house and <a href="https://joseon-universe.com">JOSEON STORIES</a>, a 36-song saga — plus free tools for creators.</p>
     <p class="bio kr" lang="ko">ARMY를 위한 애니메이션 이야기와 국악 퓨전 음악을 만듭니다.</p>
     <a class="btn btn-gold" href="mailto:hello@demosaii.com" data-name="Contact email">Collaborations · <span class="kr" lang="ko">협업 문의</span></a>
@@ -407,6 +437,12 @@
     }catch(err){}
   });
 
+  // Carousel arrows (desktop)
+  document.querySelectorAll('.reels-wrap').forEach(function(w){
+    var r=w.querySelector('.reels');
+    w.querySelector('.prev').addEventListener('click',function(){ r.scrollBy({left:-r.clientWidth*0.8,behavior:'smooth'}); });
+    w.querySelector('.next').addEventListener('click',function(){ r.scrollBy({left:r.clientWidth*0.8,behavior:'smooth'}); });
+  });
   // Internal visit counter: counts one visit per browser session (not shown on the page).
   try{
     var seen = sessionStorage.getItem('v');
