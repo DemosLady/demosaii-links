@@ -3,19 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>demosaii — music, stories, links</title>
-<meta name="description" content="demosaii — Korean fusion music that tells stories. New single At the Well from the album JONGNO, HANPAN, JOSEON STORIES, BTS animations, HAJIMA! and the tools I build. All links in one place.">
+<title>demosaii — BTS fan animations &amp; Korean fusion music</title>
+<meta name="description" content="BTS fan animations and Korean fusion music by demosaii. Watch LIFE OF ARMY, play HAJIMA!, and listen to JONGNO, HANPAN and JOSEON STORIES. All links in one place.">
+<link rel="canonical" href="https://demosaii.com/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0b0a0f">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="demosaii">
-<meta property="og:title" content="demosaii — music, stories, links">
-<meta property="og:description" content="JONGNO · HANPAN · JOSEON STORIES · HAJIMA! · everything demosaii, in one place.">
-<meta property="og:image" content="https://demosaii-links.vercel.app/og.jpg">
+<meta property="og:title" content="demosaii — BTS fan animations &amp; Korean fusion music">
+<meta property="og:url" content="https://demosaii.com/">
+<meta property="og:description" content="BTS fan animations · HAJIMA! · JONGNO · HANPAN · JOSEON STORIES — everything demosaii, in one place.">
+<meta property="og:image" content="https://demosaii.com/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:creator" content="@demosaii">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://demosaii.com/#website",
+   "url": "https://demosaii.com/",
+   "name": "demosaii",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "about": {
+    "@id": "https://demosaii.com/#artist"
+   }
+  },
+  {
+   "@type": "MusicGroup",
+   "@id": "https://demosaii.com/#artist",
+   "name": "demosaii",
+   "url": "https://demosaii.com/",
+   "description": "Korean fusion music that tells stories, and BTS fan animations.",
+   "genre": [
+    "Gugak hip-hop",
+    "Gugak house",
+    "Korean fusion"
+   ],
+   "sameAs": [
+    "https://open.spotify.com/artist/7gQBjIUase0Y3eCZpi7Vyj",
+    "https://music.apple.com/us/artist/demosaii/1746293731",
+    "https://www.youtube.com/@demosaii",
+    "https://www.instagram.com/demosaii",
+    "https://www.tiktok.com/@demosaii",
+    "https://soundcloud.com/demosaii"
+   ],
+   "album": [
+    {
+     "@type": "MusicAlbum",
+     "name": "JONGNO",
+     "alternateName": "종로",
+     "url": "https://open.spotify.com/album/4zA2PsPwS0qhXo12F8pCPv"
+    },
+    {
+     "@type": "MusicAlbum",
+     "name": "HANPAN",
+     "alternateName": "한판",
+     "url": "https://open.spotify.com/album/3GwM6Zv6jXXYmTNS1MByUD"
+    }
+   ]
+  }
+ ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0a0f'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23e7bd5c'/%3E%3C/svg%3E">
 <!-- Google Analytics 4 — replace G-9JEZM2LDKZ with the Measurement ID of the demosaii.com data stream -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9JEZM2LDKZ"></script>
@@ -94,7 +149,7 @@
   .world .s{font-size:13px;color:#9fb5ab}
 
   .army{background:var(--army-bg);color:var(--army-ink);border:1.5px solid var(--army-accent);border-radius:22px;padding:22px 20px 16px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
-  .army .deco{position:absolute;right:-22px;top:44px}
+  .army .deco{position:absolute;right:-22px;top:282px}
   .army h3{color:var(--army-accent)}
   .army .head .kr{color:var(--army-mid)}
   .army .big{display:flex;flex-direction:column;gap:4px;padding-right:80px}
@@ -104,6 +159,12 @@
   .army .desc{font-size:13px;color:var(--army-mid);line-height:1.5}
   .army .btn-play{background:var(--army-accent);color:#f4f0ff;font-weight:800;letter-spacing:.04em}
   .army .btn-play .kr{letter-spacing:0}
+  .reels{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:2px 20px 4px;scrollbar-width:none;position:relative;z-index:1}
+  .reels::-webkit-scrollbar{display:none}
+  .reel{flex:0 0 31%;max-width:130px;aspect-ratio:9/16;border-radius:14px;overflow:hidden;position:relative;scroll-snap-align:start;background:#2a2340;box-shadow:0 4px 14px rgba(60,40,140,.18)}
+  .reel img{width:100%;height:100%;object-fit:cover;display:block}
+  .reel span{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 7px;font-size:12px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+  .army .btn-play{position:relative;z-index:1}
   .army .row{border-top-color:var(--army-line);padding:12px 0;color:var(--army-ink)}
   .army .row:last-child{padding-bottom:2px}
   .army .row:hover{color:var(--army-accent)}
@@ -117,6 +178,7 @@
   .pills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
   .pill{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;border:1.5px solid #3a3446;font-weight:600;font-size:14px;transition:border-color .15s ease,color .15s ease}
   .pill:hover{border-color:var(--gold);color:var(--gold)}
+  .pills-2{grid-template-columns:repeat(2,minmax(0,1fr));padding:6px 0 10px}
 
   .learn{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;min-height:48px}
   .learn .t{display:flex;flex-direction:column;gap:3px}
@@ -139,15 +201,42 @@
     <div class="brand">
       <h1>demosaii</h1>
     </div>
-    <p class="lede">Music that tells stories. <span class="kr">이야기가 되는 음악.</span></p>
+    <p class="lede">BTS animations &amp; music that tells stories. <span class="kr">BTS 애니메이션, 그리고 이야기가 되는 음악.</span></p>
     <nav class="jump" aria-label="Sections">
-      <a href="#music">Music <span class="kr">음악</span></a>
       <a href="#army">ARMY <span class="kr">아미</span></a>
+      <a href="#music">Music <span class="kr">음악</span></a>
       <a href="#follow">Follow <span class="kr">팔로우</span></a>
       <a href="#tools">Tools <span class="kr">도구</span></a>
       <a href="#learn">Korean <span class="kr">한글</span></a>
     </nav>
   </header>
+
+  <section class="army" id="army" aria-labelledby="h-army">
+    <svg class="deco" aria-hidden="true" width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#ff8a3a"/><path d="M60 12c-2 8-1 13 2 18" stroke="#3f7d2f" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
+    <div class="head"><h3 id="h-army">For ARMY</h3><span class="kr">아미에게</span></div>
+    <div class="reels" aria-label="BTS animations on Instagram">
+      <a class="reel" href="https://www.instagram.com/reel/DeioAuxjtO_/"><img loading="lazy" src="reel-life-of-army-2.jpg" width="360" height="640" alt="LIFE OF ARMY · Part 2 — BTS fan animation"></a>
+      <a class="reel" href="https://www.instagram.com/reel/Dej2y2ZuuLc/"><img loading="lazy" src="reel-pop.jpg" width="360" height="640" alt="POP! · Namjoon — BTS fan animation"></a>
+      <a class="reel" href="https://www.instagram.com/reel/DfYmnP_y7Dr/"><img loading="lazy" src="reel-life-of-army-3.jpg" width="360" height="640" alt="LIFE OF ARMY · Part 3 — BTS fan animation"></a>
+      <a class="reel" href="https://www.instagram.com/reel/DgFycDgSPBY/"><img loading="lazy" src="reel-kaohsiung.jpg" width="360" height="640" alt="The Night the City Turned Purple · Kaohsiung — BTS fan animation"></a>
+      <a class="reel" href="https://www.instagram.com/reel/DgOeHW6yfcA/"><img loading="lazy" src="reel-lost-in-busan.jpg" width="360" height="640" alt="LOST IN BUSAN — BTS fan animation"></a>
+    </div>
+    <a class="btn btn-play" href="https://www.instagram.com/demosaii/reels/">▶ ALL BTS ANIMATIONS · <span class="kr">전체 보기</span></a>
+    <div class="big">
+      <div class="hajima">HAJIMA<span>!</span></div>
+      <div class="sub">Yoongi's Tangerine Catch</div>
+      <div class="desc">Catch the falling tangerines. Drop five and it's over. <span class="kr">떨어지는 귤을 받아요.</span></div>
+    </div>
+    <a class="btn btn-play" href="https://hajima.vercel.app">PLAY · <span class="kr">플레이</span></a>
+    <a class="row" href="https://cokodive.com?aff=2787" rel="sponsored">
+      <span class="t">
+        <span class="n">Merch &amp; albums · Cokodive</span>
+        <span class="s">Partner link · <span class="kr">굿즈와 앨범 · 제휴 링크</span></span>
+        <span class="code"><span class="l">Code</span><span class="c">DEMOSARMY10</span><span class="o">· 10% off</span></span>
+      </span>
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+    </a>
+  </section>
 
   <section class="tile hero" aria-label="New single: At the Well, from the album JONGNO">
     <div class="hero-top">
@@ -159,8 +248,7 @@
       </div>
     </div>
     <div class="btns">
-      <a class="btn btn-gold" href="https://soundcloud.com/demosaii/at-the-well">Listen · SoundCloud</a>
-      <a class="btn btn-ghost" href="https://soundcloud.com/demosaii/sets/jongno">Full album · JONGNO</a>
+      <a class="btn btn-gold" href="https://open.spotify.com/album/4zA2PsPwS0qhXo12F8pCPv">Listen · Spotify</a>
     </div>
   </section>
 
@@ -170,20 +258,14 @@
       <span class="t"><span class="n">HANPAN <span class="kr">한판</span></span><span class="s">Gugak house album · 8 tracks · <span class="kr">국악 하우스 앨범</span></span></span>
       <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
     </a>
-    <a class="row" href="https://open.spotify.com/artist/7gQBjIUase0Y3eCZpi7Vyj">
-      <span class="t"><span class="n">Spotify</span><span class="s">Artist page · <span class="kr">아티스트 페이지</span></span></span>
-      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-    </a>
-    <a class="row" href="https://music.apple.com/us/artist/demosaii/1746293731">
-      <span class="t"><span class="n">Apple Music</span><span class="s">Artist page · <span class="kr">아티스트 페이지</span></span></span>
-      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-    </a>
-    <a class="row" href="https://on.soundcloud.com/Je2lhaoLatmPD6RMf6">
-      <span class="t"><span class="n">SoundCloud</span><span class="s">Nine albums, in order · <span class="kr">아홉 앨범, 순서대로</span></span></span>
-      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-    </a>
-    <a class="row" href="https://www.youtube.com/@demosaii/releases">
-      <span class="t"><span class="n">YouTube</span><span class="s">Every release · <span class="kr">모든 발매곡</span></span></span>
+    <div class="pills pills-2">
+      <a class="pill" href="https://open.spotify.com/artist/7gQBjIUase0Y3eCZpi7Vyj">Spotify</a>
+      <a class="pill" href="https://music.apple.com/us/artist/demosaii/1746293731">Apple Music</a>
+      <a class="pill" href="https://on.soundcloud.com/Je2lhaoLatmPD6RMf6">SoundCloud</a>
+      <a class="pill" href="https://www.youtube.com/@demosaii/releases">YouTube</a>
+    </div>
+    <a class="row" href="https://www.youtube.com/@demosaii/streams">
+      <span class="t"><span class="n">Live</span><span class="s">YouTube live streams · <span class="kr">라이브 방송</span></span></span>
       <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
     </a>
     <a class="world" href="https://joseon-universe.com">
@@ -196,28 +278,6 @@
     </a>
   </section>
 
-  <section class="army" id="army" aria-labelledby="h-army">
-    <svg class="deco" aria-hidden="true" width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="#ff8a3a"/><path d="M60 12c-2 8-1 13 2 18" stroke="#3f7d2f" stroke-width="4" stroke-linecap="round" fill="none"/></svg>
-    <div class="head"><h3 id="h-army">For ARMY</h3><span class="kr">아미에게</span></div>
-    <div class="big">
-      <div class="hajima">HAJIMA<span>!</span></div>
-      <div class="sub">Yoongi's Tangerine Catch</div>
-      <div class="desc">Catch the falling tangerines. Drop five and it's over. <span class="kr">떨어지는 귤을 받아요.</span></div>
-    </div>
-    <a class="btn btn-play" href="https://hajima.vercel.app">PLAY · <span class="kr">플레이</span></a>
-    <a class="row" href="https://www.youtube.com/@demosaii/shorts">
-      <span class="t"><span class="n">BTS animations</span><span class="s">YouTube Shorts · <span class="kr">BTS 애니메이션</span></span></span>
-      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-    </a>
-    <a class="row" href="https://cokodive.com?aff=2787" rel="sponsored">
-      <span class="t">
-        <span class="n">Merch &amp; albums · Cokodive</span>
-        <span class="s">Partner link · <span class="kr">굿즈와 앨범 · 제휴 링크</span></span>
-        <span class="code"><span class="l">Code</span><span class="c">DEMOSARMY10</span><span class="o">· 10% off</span></span>
-      </span>
-      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-    </a>
-  </section>
 
   <section class="follow" id="follow" aria-labelledby="h-follow">
     <div class="head" style="padding-bottom:0"><h3 id="h-follow">Follow</h3><span class="kr">팔로우</span></div>
