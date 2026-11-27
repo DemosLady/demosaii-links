@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.demosaii.com/sitemap.xml
+Sitemap: https://demosaii.com/sitemap.xml
